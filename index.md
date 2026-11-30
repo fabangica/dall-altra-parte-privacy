@@ -64,7 +64,17 @@ Per proteggere la privacy degli autori, l'app utilizza una rappresentazione pubb
 
 Gli utenti non devono inserire nei contenuti pubblicati dati personali propri o di altre persone che non desiderano rendere pubblici.
 
-## 6. Servizi utilizzati
+## 6. Pubblicazione dei contenuti dell’utente
+
+Quando l’utente invia una storia, un commento o altro contenuto attraverso le funzionalità della community, autorizza Dall’Altra Parte a ospitare, elaborare, moderare, pubblicare e rendere visibile tale contenuto agli altri utenti dell’app, esclusivamente per fornire e gestire le funzionalità della community.
+
+L’autorizzazione riguarda esclusivamente l’utilizzo del contenuto nell’ambito del servizio Dall’Altra Parte e non comporta la cessione della proprietà del contenuto da parte dell’utente.
+
+L’utente dichiara di avere il diritto di pubblicare i contenuti inviati e di non violare, attraverso tali contenuti, i diritti di altre persone o soggetti.
+
+L’utente può richiedere la rimozione dei propri contenuti nei limiti delle funzionalità e delle procedure previste dall’app e dalla normativa applicabile.
+
+## 7. Servizi utilizzati
 
 L'app utilizza servizi tecnici di terze parti necessari al funzionamento dell'applicazione, inclusi servizi per l'autenticazione, la gestione del database e l'archiviazione dei dati.
 
@@ -72,7 +82,7 @@ I dati possono essere trattati attraverso l'infrastruttura di **Supabase**, util
 
 Per informazioni sul trattamento dei dati da parte di Supabase, l'utente può consultare la relativa documentazione e informativa sulla privacy del servizio.
 
-## 7. Conservazione dei dati
+## 8. Conservazione dei dati
 
 I dati vengono conservati per il periodo necessario a fornire il servizio e a gestire gli account, i contenuti e le attività di moderazione.
 
@@ -80,19 +90,19 @@ Quando l'utente elimina il proprio account, l'app avvia la procedura di cancella
 
 Alcuni dati possono essere conservati per il periodo necessario a rispettare obblighi di legge, tutelare i diritti del titolare o gestire eventuali contestazioni.
 
-## 8. Cancellazione dell'account
+## 9. Cancellazione dell'account
 
 L'utente può richiedere la cancellazione del proprio account direttamente dall'app attraverso la funzione **Elimina account**.
 
 La cancellazione comporta la disattivazione dell'accesso all'account e l'avvio della procedura di eliminazione dei dati associati.
 
-## 9. Sicurezza
+## 10. Sicurezza
 
 Adottiamo misure tecniche e organizzative ragionevoli per proteggere i dati personali da accessi non autorizzati, perdita, alterazione o divulgazione.
 
 Nessun sistema informatico può tuttavia garantire una sicurezza assoluta.
 
-## 10. Diritti dell'utente
+## 11. Diritti dell'utente
 
 L'utente può, nei limiti previsti dalla normativa applicabile, chiedere informazioni sui propri dati personali e richiederne l'accesso, la rettifica, la cancellazione o la limitazione del trattamento.
 
@@ -100,13 +110,13 @@ Per esercitare i propri diritti o per domande relative alla privacy è possibile
 
 **fabangica@gmail.com**
 
-## 11. Modifiche a questa informativa
+## 12. Modifiche a questa informativa
 
 Questa informativa può essere aggiornata quando necessario, ad esempio in caso di modifiche all'app, ai servizi utilizzati o alla normativa applicabile.
 
 La versione aggiornata sarà pubblicata a questo indirizzo.
 
-## 12. Contatti
+## 13. Contatti
 
 Per qualsiasi domanda relativa alla privacy:
 
