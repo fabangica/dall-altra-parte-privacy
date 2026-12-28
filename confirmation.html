@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+
+  <title>Dall’Altra Parte – Verifica account</title>
+
+  <script>
+    (() => {
+      const query = new URLSearchParams(location.search);
+      const fragment = new URLSearchParams(location.hash.slice(1));
+
+      const hasError =
+        query.has('error') ||
+        query.has('error_code') ||
+        fragment.has('error') ||
+        fragment.has('error_code');
+
+      history.replaceState(null, '', location.pathname);
+
+      document.addEventListener('DOMContentLoaded', () => {
+        if (hasError) {
+          document.getElementById('heading').textContent =
+            'Verifica non completata';
+
+          document.getElementById('message').textContent =
+            'Il collegamento potrebbe essere scaduto o non valido. Se non riesci ad accedere, contatta la nostra assistenza.';
+        }
+      });
+    })();
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f5efe7;
+      color: #442b25;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    main {
+      width: 100%;
+      max-width: 460px;
+      background: #fff;
+      padding: 32px;
+      border: 1px solid #e1d8ce;
+      border-radius: 24px;
+      text-align: center;
+    }
+
+    h1 { font-size: 30px; }
+    h2 { font-size: 22px; color: #a95235; }
+
+    p {
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: #a95235;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Dall’Altra Parte</h1>
+
+    <h2 id="heading">Verifica dell’account</h2>
+
+    <p id="message">
+      Torna nell’app Dall’Altra Parte e accedi con
+      il tuo indirizzo email e la tua password.
+    </p>
+
+    <p>
+      Hai bisogno di assistenza?
+    </p>
+
+    <p>
+      <a href="mailto:dallaltraparteofficial@gmail.com">
+        dallaltraparteofficial@gmail.com
+      </a>
+    </p>
+  </main>
+</body>
+</html>
